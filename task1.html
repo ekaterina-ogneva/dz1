@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li> <a href="index.html">Главная</a></li>
+        <li> <a href="task1.html">Проекты</a>   </li>
+    </ul>
+    <H2>Мои проекты</H2>
+    <h3>Сайт-визитка</h3>
+    <p>Мой первый сайт, созданный на курсах</p><br>
+    <a href="https://ekaterina-ogneva.github.io/Praktika1/" target="_blank">Посмотреть проект</a>
+    <H3>Сайт пиццерии</H3>
+    <p>Учебный проект с формой заказа</p>
+    <a href="https://ekaterina-ogneva.github.io/pizza.1/" target="_blank">Перейти к заказу</a>
+    <h3>Форма обратной связи</h3>
+    <form action="#" method="post">
+         <label for="user_name">Ваше имя:</label><br>
+    <input type="text" name="name" id="user_name" placeholder="Введите ваше имя">
+    <br>
+    <label for="user_mail">Ваш email:</label><br>
+    <input type="text" name="mail" id="user_mail" placeholder="user@example.com">
+    <br>
+     <label for="user_tema">Тема обращения</label><br>
+     <select type="text" name="tema" id="user_tema">
+        <option value="ru">Предложение о работе</option>
+        <option value="en">Другая тема</option>
+     </select><br>
+     <label for="user_message">Сообщение:</label><br>
+     <textarea name="message" id="user_message" rows="5" cols="30">Напишите ваше сообщение</textarea><br>
+<input type="checkbox" name="subscribe" value="yes">Хочу получать новости о новых проектах<BR>
+<label for="user_urgency"> Срочность:</label><br>
+<input type="radio" name="urgency" id="user_urgency" value="urgent">Срочно
+<input type="radio" name="urgency" id="user_urgency" value="not_urgent">Не срочно
+<br>
+<button>Отправить сообщение</button>
+<button>Очистить форму</button>
+    </form>
+</body>
+</html>
